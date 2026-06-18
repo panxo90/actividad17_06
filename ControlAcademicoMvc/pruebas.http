@@ -1,0 +1,8 @@
+POST http://localhost:5285/Estudiante/Registrar
+Content-Type: application/json
+
+{
+  "carne": 2026099,
+  "nombre": "Carlos Pérez",
+  "promedio": 88.5
+}
